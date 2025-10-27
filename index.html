@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MindEase 🌿 | Your AI Companion</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #e3f2fd, #f1f8e9);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      height: 100vh;
+      color: #2e3a59;
+      overflow: hidden;
+    }
+
+    header {
+      text-align: center;
+      padding: 25px 20px 10px;
+    }
+
+    header h1 {
+      font-size: 2.3rem;
+      color: #2e7d32;
+      margin-bottom: 5px;
+      letter-spacing: 0.5px;
+    }
+
+    header p {
+      font-size: 1rem;
+      color: #455a64;
+      font-weight: 500;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: row;
+      gap: 40px;
+      margin-top: 40px;
+      flex-wrap: wrap;
+    }
+
+    .info {
+      max-width: 400px;
+      text-align: left;
+      line-height: 1.6;
+    }
+
+    .info h2 {
+      color: #1b5e20;
+      margin-bottom: 10px;
+      font-size: 1.4rem;
+    }
+
+    .info p {
+      font-size: 1rem;
+      color: #37474f;
+    }
+
+    .chatbox {
+      background: #ffffff;
+      border-radius: 20px;
+      box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.1);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    iframe {
+      border: none;
+      border-radius: 12px;
+      box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.08);
+    }
+
+    footer {
+      position: absolute;
+      bottom: 10px;
+      font-size: 0.9rem;
+      color: #607d8b;
+    }
+
+    footer span {
+      color: #2e7d32;
+      font-weight: 600;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>MindEase 🌿</h1>
+    <p>Your empathetic AI companion for emotional wellbeing</p>
+  </header>
+
+  <div class="container">
+    <div class="info">
+      <h2>What is MindEase?</h2>
+      <p>
+        <strong>MindEase</strong> is a caring, conversational AI designed to help
+        people manage their <strong>moods, stress, and emotions</strong> through
+        compassionate dialogue. It listens, supports, and suggests healthy coping
+        activities like breathing, journaling, and mindfulness.
+      </p>
+      <br />
+      <h2>What Makes It Unique?</h2>
+      <p>
+        Unlike generic chatbots, MindEase adapts its tone to the user’s emotional
+        state — offering warmth when needed, calm guidance during stress, and
+        directing to crisis helplines in critical moments.
+      </p>
+    </div>
+
+    <div class="chatbox">
+      <!-- MindEase AI Embed -->
+     <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+<df-messenger
+  chat-icon="https:&#x2F;&#x2F;www.freepik.com&#x2F;free-vector&#x2F;magic-ball-with-electric-lightning-inside-realistic_6055215.htm"
+  intent="WELCOME"
+  chat-title="MindEase"
+  agent-id="fd8094a2-856f-43ac-88b0-4245b6218a53"
+  language-code="en"
+></df-messenger>
+    </div>
+  </div>
+
+  <footer>
+    Created with 💚 by <span>Viraaj Mehta</span> — for a better tomorrow.
+  </footer>
+</body>
+</html>
